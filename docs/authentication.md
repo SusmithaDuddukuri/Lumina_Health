@@ -1,3 +1,7 @@
-﻿# Authentication
+﻿# docs: document authentication routes and flows
 
-Documents login, signup and password recovery interfaces.
+Covers /login, /signup, and /forgot-password pages organized inside the (auth) route group.
+
+## Reference
+- Repository: `SusmithaDuddukuri/Lumina_Health`
+- Primary Source: `src/app/(auth)/login/page.tsx`
