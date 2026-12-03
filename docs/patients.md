@@ -1,3 +1,7 @@
-﻿# Patient Management
+﻿# docs: document patients management module
 
-Documents the patient management interface and its features.
+Documents patient directory views, status summaries, and typed data dependencies at /patients.
+
+## Reference
+- Repository: `SusmithaDuddukuri/Lumina_Health`
+- Primary Source: `src/app/(dashboard)/patients/page.tsx`
